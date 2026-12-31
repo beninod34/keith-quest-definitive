@@ -231,6 +231,7 @@ module Settings
     return [
       [_INTL("Kanto Pokédex"), 0],
       [_INTL("Johto Pokédex"), 1],
+      [_INTL("Wayne Pokédex"), 2],
       _INTL("National Pokédex")
     ]
   end
@@ -326,6 +327,11 @@ module Settings
   # and prevents the player from accessing Pokémon storage via the party screen
   # with it.
   DISABLE_BOX_LINK_SWITCH   = 35
+  # The Game Switch which, while ON, lets the player relearn moves from the
+  # Pokémon summary screen. While OFF, that option is hidden.
+  SUMMARY_RELEARN_SWITCH    = 75
+  # The item used up each time a move is relearned from the summary screen.
+  SUMMARY_RELEARN_ITEM      = :MOVETOKEN
 
   #=============================================================================
 
