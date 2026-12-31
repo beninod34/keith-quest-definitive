@@ -1,4 +1,4 @@
-CARPET_CHALLENGE_SWITCH = 112   # ON while the challenge is running
+CARPET_CHALLENGE_SWITCH = 113   # ON while the challenge is running
 
 # Carpet Terrain Tag
 GameData::TerrainTag.register({

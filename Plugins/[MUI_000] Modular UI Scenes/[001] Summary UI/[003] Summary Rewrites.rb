@@ -111,7 +111,7 @@ class PokemonSummary_Scene
       when :nickname then commands[cmd] = _INTL("Nickname")      if Settings::MECHANICS_GENERATION >= 9 && !@pokemon.foreign?
       when :pokedex  then commands[cmd] = _INTL("View Pokédex")  if $player.has_pokedex
       when :moves    then commands[cmd] = _INTL("Check Moves")   if Settings::MECHANICS_GENERATION >= 9 && !@pokemon.moves.empty?
-      when :remember then commands[cmd] = _INTL("Remember Move") if Settings::MECHANICS_GENERATION >= 9 && @pokemon.can_relearn_move?
+      when :remember then commands[cmd] = _INTL("Remember Move") if Settings::MECHANICS_GENERATION >= 9 && $game_switches[Settings::SUMMARY_RELEARN_SWITCH] && @pokemon.can_relearn_move?
       when :forget   then commands[cmd] = _INTL("Forget Move")   if Settings::MECHANICS_GENERATION >= 9 && @pokemon.moves.length > 1
       when :tms      then commands[cmd] = _INTL("Use TM's")      if Settings::MECHANICS_GENERATION >= 9 && $bag.has_compatible_tm?(@pokemon)
       when :mark     then commands[cmd] = _INTL("Mark")
@@ -175,8 +175,18 @@ class PokemonSummary_Scene
     #---------------------------------------------------------------------------
     # [:remember] Reteach this Pokemon a previously known move. (Gen 9+)
     when :remember
-      pbRelearnMoveScreen(@pokemon)
-      dorefresh = true
+      # Costs one item per move learned. The item is only used up if a move is
+      # actually learned.
+      token = GameData::Item.get(Settings::SUMMARY_RELEARN_ITEM)
+      if !$bag.has?(token.id)
+        pbMessage(_INTL("You need a {1} to remember a move.", token.name)) { pbUpdate }
+      elsif pbConfirmMessage(_INTL("Use a {1} to remember a move? You have {2}.", token.name, $bag.quantity(token.id))) { pbUpdate }
+        if pbRelearnMoveScreen(@pokemon)
+          $bag.remove(token.id)
+          pbMessage(_INTL("One {1} was used up.", token.name)) { pbUpdate }
+        end
+        dorefresh = true
+      end
     #---------------------------------------------------------------------------
     # [:forget] Forget a currently known move. (Gen 9+)
     when :forget
