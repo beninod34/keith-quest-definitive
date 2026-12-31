@@ -579,8 +579,8 @@ module MidbattleScripts
 
   LITTLE_BROTHER = {
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITTLEBROTHER,
+      "editWindow" => ["Dominic", "bw choice"],
       "speech"  => "YES, HAHAHA!"
     },
     "BattlerFainted_foe" => {
@@ -589,8 +589,8 @@ module MidbattleScripts
       "speech"  => "Grrrrr... No Fair!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITTLEBROTHER,
+      "editWindow" => ["Dominic", "bw choice"],
       "speech" => "Hey, no fair!!"
     },
     "BeforeItemUse_foe" => {
@@ -604,8 +604,8 @@ module MidbattleScripts
       "speech" => "No way, give me 6 more Pokemon to use!"
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITTLEBROTHER,
+      "editWindow" => ["Dominic", "bw choice"],
       "speech" => "HAHA, YES! I'M GONNA WIN! I'M GONNA WIN!"
     },
     "BattleEndLoss" => {
@@ -622,8 +622,8 @@ module MidbattleScripts
       "speech" => "Show me a good time, Keith!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LABMONGER,
+      "editWindow" => ["Benino", "bw choice"],
       "speech"  => "Heeeeeeeeeeee!"
     },
     "BattlerFainted_foe" => {
@@ -632,8 +632,8 @@ module MidbattleScripts
       "speech"  => "Sheeeeeeeeesh!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LABMONGER,
+      "editWindow" => ["Benino", "bw choice"],
       "speech" => "Heeeeeeeeee! This kid is using an item!"
     },
     "BeforeItemUse_foe" => {
@@ -642,8 +642,8 @@ module MidbattleScripts
       "speech" => "Don't mind me..."
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LABMONGER,
+      "editWindow" => ["Benino", "bw choice"],
       "speech" => "Let's see if he can get himself out of the corner..!"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -752,8 +752,8 @@ module MidbattleScripts
       "speech" => "Let's see who's the stronger Keith today!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITESKINLEGEND,
+      "editWindow" => ["Brandon", "bw choice"],
       "speech"  => "BOOM Baby!"
     },
     "BattlerFainted_foe" => {
@@ -762,8 +762,8 @@ module MidbattleScripts
       "speech"  => "Dayum!!!!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITESKINLEGEND,
+      "editWindow" => ["Brandon", "bw choice"],
       "speech" => "Really, you can do that?"
     },
     "BeforeItemUse_foe" => {
@@ -772,8 +772,8 @@ module MidbattleScripts
       "speech" => "Alright, gotta power up."
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITESKINLEGEND,
+      "editWindow" => ["Brandon", "bw choice"],
       "speech" => "Hmph. *smirks*"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -802,8 +802,8 @@ module MidbattleScripts
       "speech" => "Let's fight till we wake the dead!!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :CROWNLESSKING,
+      "editWindow" => ["Luke", "bw choice"],
       "speech"  => "Holy shit!!!"
     },
     "BattlerFainted_foe" => {
@@ -812,8 +812,8 @@ module MidbattleScripts
       "speech"  => "Fuck!!!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :CROWNLESSKING,
+      "editWindow" => ["Luke", "bw choice"],
       "speech" => "Lol an item? I guess I'll take it a little easier on you!"
     },
     "BeforeItemUse_foe" => {
@@ -822,8 +822,8 @@ module MidbattleScripts
       "speech" => "Damn, looks like I gotta cheat a little bit..."
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :CROWNLESSKING,
+      "editWindow" => ["Luke", "bw choice"],
       "speech" => "Let's see if he can get himself out of the corner..!"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -846,8 +846,8 @@ module MidbattleScripts
       "speech" => "Don't disappoint me, Keith..."
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :PRIMORDIALEMPEROR,
+      "editWindow" => ["Alex", "bw choice"],
       "speech"  => "..."
     },
     "BattlerFainted_foe" => {
@@ -856,8 +856,8 @@ module MidbattleScripts
       "speech"  => "Impressive, Keith! Very impressive!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :PRIMORDIALEMPEROR,
+      "editWindow" => ["Alex", "bw choice"],
       "speech" => "Even at this level, am I too strong for you to handle?"
     },
     "BeforeItemUse_foe" => {
@@ -866,8 +866,8 @@ module MidbattleScripts
       "speech" => "Excellent work so far, Keith."
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :PRIMORDIALEMPEROR,
+      "editWindow" => ["Alex", "bw choice"],
       "speech" => "Are you going to give up after coming so far?"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -890,7 +890,7 @@ module MidbattleScripts
       "speech" => "Ho ho ho... such delightful creatures!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
+      "setSpeaker" => :GRANDMASTER,
       "editWindow" => ["Barry", "bw choice"],
       "speech"  => "So that's how it works..."
     },
@@ -913,7 +913,7 @@ module MidbattleScripts
       "speech" => "Forgive me, my finger slipped!"
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
+      "setSpeaker" => :GRANDMASTER,
       "editWindow" => ["Barry", "bw choice"],
       "speech" => "Barry: Are you okay, child? You seem tense!"
     },
@@ -940,8 +940,8 @@ module MidbattleScripts
       "speech" => "*Tightens Durag* Durag, give me hope!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :SILKYSAINT,
+      "editWindow" => ["Lascelles", "bw choice"],
       "speech"  => "BOOM! How does my cooking taste!?"
     },
     "BattlerFainted_foe" => {
@@ -950,13 +950,13 @@ module MidbattleScripts
       "speech"  => "IT DOESN'T MATTER HOW MANY TIMES I GET HIT! I'LL KEEP GETTING UP AGAIN AND AGAIN!!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :SILKYSAINT,
+      "editWindow" => ["Lascelles", "bw choice"],
       "speech" => "!\n!?\nAre you serious right now Keith?\nAre you actually for real?\nDid I just see-\nDid you just use an item!?\nAN ITEM!?!?!"
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :SILKYSAINT,
+      "editWindow" => ["Lascelles", "bw choice"],
       "speech" => "THIS IS WHAT TESTS YOUR TRUE POWER, KEITH!\nARE YOUR EMBERS FADING?\nOR DO YOU STILL HAVE AN INFERNO INSIDE YOU?!"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -975,8 +975,8 @@ module MidbattleScripts
 
   CRAZWONK = {
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :CRAZWONK,
+      "editWindow" => ["Andrae", "bw choice"],
       "speech"  => "GO TO BED LITTLE FUCK!"
     },
     "BattlerFainted_foe" => {
@@ -985,8 +985,8 @@ module MidbattleScripts
       "speech"  => "YOU'RE BEING A DICKASS!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :CRAZWONK,
+      "editWindow" => ["Andrae", "bw choice"],
       "speech" => "This NPC is doing an illegal U-Turn."
     },
     "BeforeItemUse_foe" => {
@@ -1009,8 +1009,8 @@ module MidbattleScripts
 
   OLMAN = {
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :OLMAN,
+      "editWindow" => ["Tip", "bw choice"],
       "speech"  => "Life just ain't swell I guess."
     },
     "BattlerFainted_foe" => {
@@ -1019,8 +1019,8 @@ module MidbattleScripts
       "speech"  => "Perfect."
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :OLMAN,
+      "editWindow" => ["Tip", "bw choice"],
       "speech" => "Man, you're twisting my tip with that one."
     },
     "BeforeItemUse_foe" => {
@@ -1056,8 +1056,8 @@ module MidbattleScripts
       "speech" => "I'm hyped!!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :ORGXIIIMEMBER,
+      "editWindow" => ["Adam", "bw choice"],
       "speech"  => "Ah, my bad Keith, are you ok?"
     },
     "BattlerFainted_foe" => {
@@ -1085,8 +1085,8 @@ module MidbattleScripts
 
   FALSEPAPA = {
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :FALSEPAPA,
+      "editWindow" => ["Gyro", "bw choice"],
       "speech"  => "I'll save that one for later."
     },
     "BattlerFainted_foe" => {
@@ -1095,8 +1095,8 @@ module MidbattleScripts
       "speech"  => "Damn brat!!<icon=ANGER>"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :FALSEPAPA,
+      "editWindow" => ["Gyro", "bw choice"],
       "speech" => "The smugness after using that<icon=ANGER>"
     },
     "BeforeItemUse_foe" => {
@@ -1119,8 +1119,8 @@ module MidbattleScripts
 
   COACH = {
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :COACH,
+      "editWindow" => ["Raymond", "bw choice"],
       "speech"  => "Aaand boom goes the dynamite."
     },
     "BattlerFainted_foe" => {
@@ -1129,8 +1129,8 @@ module MidbattleScripts
       "speech"  => "Relax. Everybody gets one buddy."
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :COACH,
+      "editWindow" => ["Raymond", "bw choice"],
       "speech" => "Trying to cheese me I see."
     },
     "BeforeItemUse_foe" => {
@@ -1158,8 +1158,8 @@ module MidbattleScripts
       "speech" => "I'M ALREADY GETTING EXCITED!!!!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :POKEMONBREEDER,
+      "editWindow" => ["Killa", "bw choice"],
       "speech"  => "Man that was hot..."
     },
     "BattlerFainted_foe" => {
@@ -1192,8 +1192,8 @@ module MidbattleScripts
       "speech" => "The souls of every Loli watch over me now!\nMagical Girl Sign:\nLoli Vengeance Pretty Cure Fly High Power!!!!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :NUBILEDEITY,
+      "editWindow" => ["Loli God", "bw choice"],
       "speech"  => "Your end is near!!"
     },
     "BattlerFainted_foe" => {
@@ -1202,8 +1202,8 @@ module MidbattleScripts
       "speech"  => "Kyaaaaaa!!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :NUBILEDEITY,
+      "editWindow" => ["Loli God", "bw choice"],
       "speech" => "The Gall!"
     },
     "BeforeItemUse_foe" => {
@@ -1212,8 +1212,8 @@ module MidbattleScripts
       "speech" => "I will not lose hope!!"
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :NUBILEDEITY,
+      "editWindow" => ["Loli God", "bw choice"],
       "speech" => "The horrors are almost over- I'll put an end to you now!!"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -1427,8 +1427,8 @@ module MidbattleScripts
       "speech" => "<b>RRRRAAAAAAAAAAGGGHHHHHH!</b>"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITTLEWARRIOR,
+      "editWindow" => ["Dominic", "bw choice"],
       "speech"  => "HA! Eat that!!!"
     },
     "BattlerFainted_foe" => {
@@ -1437,8 +1437,8 @@ module MidbattleScripts
       "speech"  => "YOU CHEATER!!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITTLEWARRIOR,
+      "editWindow" => ["Dominic", "bw choice"],
       "speech" => "No Fair, No Fair!!!!!"
     },
     "BeforeItemUse_1_foe" => {
@@ -1462,8 +1462,8 @@ module MidbattleScripts
       "speech" => "I'm gonna heal forever and ever and-\nHEY!!! WHERE'D THE REST OF MY RESTORES GO!?\nCALICO!!!?!?!? YOU CAN'T EAT THOSE!!!!!!!!!"
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITTLEWARRIOR,
+      "editWindow" => ["Dominic", "bw choice"],
       "speech" => "YES! You're gonna lose!!!"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -1485,8 +1485,8 @@ module MidbattleScripts
       "speech" => "Show me a good time, Keith!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LABMONGERV2,
+      "editWindow" => ["Benino", "bw choice"],
       "speech"  => "Heeeeeeeeeeee!"
     },
     "BattlerFainted_foe" => {
@@ -1495,8 +1495,8 @@ module MidbattleScripts
       "speech"  => "Sheeeeeeeeesh!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LABMONGERV2,
+      "editWindow" => ["Benino", "bw choice"],
       "speech" => "Heeeeeeeeee! This kid is using an item!"
     },
     "BeforeItemUse_foe" => {
@@ -1505,8 +1505,8 @@ module MidbattleScripts
       "speech" => "Don't mind me..."
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LABMONGERV2,
+      "editWindow" => ["Benino", "bw choice"],
       "speech" => "Let's see if he can get himself out of the corner..!"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -1536,8 +1536,8 @@ module MidbattleScripts
       "speech" => "Let's see who's the stronger Keith today!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITESKINLEGENDV2,
+      "editWindow" => ["Brandon", "bw choice"],
       "speech"  => "BOOM Baby!"
     },
     "BattlerFainted_foe" => {
@@ -1546,8 +1546,8 @@ module MidbattleScripts
       "speech"  => "Dayum!!!!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITESKINLEGENDV2,
+      "editWindow" => ["Brandon", "bw choice"],
       "speech" => "Really, you can do that?"
     },
     "BeforeItemUse_foe" => {
@@ -1556,8 +1556,8 @@ module MidbattleScripts
       "speech" => "Alright, gotta power up."
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :LITESKINLEGENDV2,
+      "editWindow" => ["Brandon", "bw choice"],
       "speech" => "Hmph. *smirks*"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -1586,8 +1586,8 @@ module MidbattleScripts
       "speech" => "Let's fight till we wake the dead!!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :CROWNLESSKINGV2,
+      "editWindow" => ["Luke", "bw choice"],
       "speech"  => "Holy shit!!!"
     },
     "BattlerFainted_foe" => {
@@ -1596,8 +1596,8 @@ module MidbattleScripts
       "speech"  => "Fuck!!!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :CROWNLESSKINGV2,
+      "editWindow" => ["Luke", "bw choice"],
       "speech" => "Lol an item? I guess I'll take it a little easier on you!"
     },
     "BeforeItemUse_foe" => {
@@ -1606,8 +1606,8 @@ module MidbattleScripts
       "speech" => "Damn, looks like I gotta cheat a little bit..."
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :CROWNLESSKINGV2,
+      "editWindow" => ["Luke", "bw choice"],
       "speech" => "Let's see if he can get himself out of the corner..!"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -1630,8 +1630,8 @@ module MidbattleScripts
       "speech" => "Don't disappoint me, Keith..."
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :PRIMORDIALEMPERORV2,
+      "editWindow" => ["Alex", "bw choice"],
       "speech"  => "..."
     },
     "BattlerFainted_foe" => {
@@ -1640,8 +1640,8 @@ module MidbattleScripts
       "speech"  => "Impressive, Keith! Very impressive!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :PRIMORDIALEMPERORV2,
+      "editWindow" => ["Alex", "bw choice"],
       "speech" => "Even at this level, am I too strong for you to handle?"
     },
     "BeforeItemUse_foe" => {
@@ -1650,8 +1650,8 @@ module MidbattleScripts
       "speech" => "Excellent work so far, Keith."
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :PRIMORDIALEMPERORV2,
+      "editWindow" => ["Alex", "bw choice"],
       "speech" => "Are you going to give up after coming so far?"
     },
     "BeforeLastSwitchIn_foe" => {
@@ -1674,7 +1674,7 @@ module MidbattleScripts
       "speech" => "Ho ho ho... such delightful creatures!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
+      "setSpeaker" => :GRANDMASTERV2,
       "editWindow" => ["Barry", "bw choice"],
       "speech"  => "So that's how it works..."
     },
@@ -1697,7 +1697,7 @@ module MidbattleScripts
       "speech" => "Forgive me, my finger slipped!"
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
+      "setSpeaker" => :GRANDMASTERV2,
       "editWindow" => ["Barry", "bw choice"],
       "speech" => "Barry: Are you okay, child? You seem tense!"
     },
@@ -1724,8 +1724,8 @@ module MidbattleScripts
       "speech" => "*Tightens Durag* Durag, give me hope!"
     },
     "BattlerFainted_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :SILKYSAINTV2,
+      "editWindow" => ["Lascelles", "bw choice"],
       "speech"  => "BOOM! How does my cooking taste!?"
     },
     "BattlerFainted_foe" => {
@@ -1734,13 +1734,13 @@ module MidbattleScripts
       "speech"  => "IT DOESN'T MATTER HOW MANY TIMES I GET HIT! I'LL KEEP GETTING UP AGAIN AND AGAIN!!"
     },
     "BeforeItemUse_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :SILKYSAINTV2,
+      "editWindow" => ["Lascelles", "bw choice"],
       "speech" => "!\n!?\nAre you serious right now Keith?\nAre you actually for real?\nDid I just see-\nDid you just use an item!?\nAN ITEM!?!?!"
     },
     "BeforeLastSwitchIn_player" => {
-      "setSpeaker" => nil,
-      "editWindow" => [nil, "bw choice"],
+      "setSpeaker" => :SILKYSAINTV2,
+      "editWindow" => ["Lascelles", "bw choice"],
       "speech" => "THIS IS WHAT TESTS YOUR TRUE POWER, KEITH!\nARE YOUR EMBERS FADING?\nOR DO YOU STILL HAVE AN INFERNO INSIDE YOU?!"
     },
     "BeforeLastSwitchIn_foe" => {
