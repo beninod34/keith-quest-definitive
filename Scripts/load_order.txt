@@ -415,6 +415,8 @@ Badges_BadgeCase.rb
 EVTraining.rb
 Map_AdjustableMapRegions.rb
 MegaStoneHints.rb
+Light Up Darkness.rb
 AtelierScripts.rb
 [[ Main ]].rb
 Main.rb
+

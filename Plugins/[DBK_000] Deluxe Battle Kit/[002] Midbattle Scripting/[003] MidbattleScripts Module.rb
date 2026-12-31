@@ -1345,8 +1345,8 @@ module MidbattleScripts
       "text_D"           => "Luke: \"HAPPY\"",
       "characterSlide_B" => ["Friend_Brandon", :Right],
       "text_E"           => "Brandon: \"BIRTH-\"",
-      "characterSlide_C" => ["Friend_Barry", :Left],
-      "text_F"           => "Barry: \"DAY\"",
+      "characterSlide_C" => ["Friend_Z", :Left],
+      "text_F"           => "Z: \"DAY\"",
       "characterSlide_D" => ["Friend_Alex", :Right],
       "text_G"           => "Alex: \"TO\"",
       "characterSlide_E" => ["Friend_Lascelles", :Left],
@@ -1417,6 +1417,343 @@ module MidbattleScripts
       "setSpeaker" => :FINALBATTLE,
       "editWindow" => ["Shadow Keith", "bw choice"],
       "speech" => "HAHAHAHAHAHAHAHAHAHAHAHAHAAAAAAAA!!!!"
+    }
+  }
+
+  LITTLEWARRIOR = {
+    "RoundStartCommand_1_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "<b>RRRRAAAAAAAAAAGGGHHHHHH!</b>"
+    },
+    "BattlerFainted_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "HA! Eat that!!!"
+    },
+    "BattlerFainted_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "YOU CHEATER!!"
+    },
+    "BeforeItemUse_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "No Fair, No Fair!!!!!"
+    },
+    "BeforeItemUse_1_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "HA! IT'S LIKE YOU DID NOTHING!!"
+    },
+    "BeforeItemUse_2_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "I'm gonna win! I'm gonna win! Win- winwinwin!!"
+    },
+    "BeforeItemUse_3_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "My Pokemon trainer skills are the absolute best!!"
+    },
+    "AfterItemUse_4_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "I'm gonna heal forever and ever and-\nHEY!!! WHERE'D THE REST OF MY RESTORES GO!?\nCALICO!!!?!?!? YOU CAN'T EAT THOSE!!!!!!!!!"
+    },
+    "BeforeLastSwitchIn_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "YES! You're gonna lose!!!"
+    },
+    "BeforeLastSwitchIn_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "GRRR... This isn't over yet!!"
+    },
+    "BattleEndLoss" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "I WIN!!! I'M THE BEST!!! TAKE THAT!! HAHAHAHA!"
+    }
+  }
+
+  LABMONGERV2 = {
+    "RoundStartCommand_1_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Show me a good time, Keith!"
+    },
+    "BattlerFainted_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "Heeeeeeeeeeee!"
+    },
+    "BattlerFainted_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "Sheeeeeeeeesh!"
+    },
+    "BeforeItemUse_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Heeeeeeeeee! This kid is using an item!"
+    },
+    "BeforeItemUse_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Don't mind me..."
+    },
+    "BeforeLastSwitchIn_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Let's see if he can get himself out of the corner..!"
+    },
+    "BeforeLastSwitchIn_foe" => {
+      "changeBGM" => "Khaotic Good",
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "I'm going full monke, Keith! Let's show him our divine lightning, Zekrom!!!"
+    },
+    "AfterLastSwitchIn_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "I'm getting pumped. I guess it's time to start schmooving, as well.",
+      "text" => "*Benino starts shmooving so fast, that an electric current generates due to the static electricity between his feet and the ground*",
+      "changeTerrain_8" => :Electric
+    },
+    "BattleEndLoss" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Alright, I won! Looks like we are playing FighterZ next, better hit the lab Keith! Heeeeeeeeeeeeeeeeeeee!"
+    }
+  }
+
+  LITESKINLEGENDV2 = {
+    "RoundStartCommand_1_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Let's see who's the stronger Keith today!"
+    },
+    "BattlerFainted_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "BOOM Baby!"
+    },
+    "BattlerFainted_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "Dayum!!!!"
+    },
+    "BeforeItemUse_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Really, you can do that?"
+    },
+    "BeforeItemUse_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Alright, gotta power up."
+    },
+    "BeforeLastSwitchIn_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Hmph. *smirks*"
+    },
+    "BeforeLastSwitchIn_foe" => {
+      "changeBGM" => "Khaotic Good",
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "*Silent Concentration Mode*",
+    },
+    "AfterLastSwitchIn_foe" => {
+      "text" => "<i>Brandon leaves the concentration mode for only a second to utter these few, powerful words</i>",
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "G i v e   m e   s t r e n g t h",
+    },
+    "BattleEndLoss" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Hmph, guess I won this time, Keith."
+    }
+  }
+
+  CROWNLESSKINGV2 = {
+    "RoundStartCommand_1_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Let's fight till we wake the dead!!"
+    },
+    "BattlerFainted_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "Holy shit!!!"
+    },
+    "BattlerFainted_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "Fuck!!!"
+    },
+    "BeforeItemUse_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Lol an item? I guess I'll take it a little easier on you!"
+    },
+    "BeforeItemUse_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Damn, looks like I gotta cheat a little bit..."
+    },
+    "BeforeLastSwitchIn_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Let's see if he can get himself out of the corner..!"
+    },
+    "BeforeLastSwitchIn_foe" => {
+      "changeBGM" => "Khaotic Good",
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Alright Keith, I'll hold nothing back from this point on! Part the clouds with Hellfire, Reshiram!!!"
+    },
+    "BattleEndLoss" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Ah, guess I overdid it a bit..."
+    }
+  }
+
+  PRIMORDIALEMPERORV2 = {
+    "RoundStartCommand_1_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Don't disappoint me, Keith..."
+    },
+    "BattlerFainted_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "..."
+    },
+    "BattlerFainted_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "Impressive, Keith! Very impressive!"
+    },
+    "BeforeItemUse_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Even at this level, am I too strong for you to handle?"
+    },
+    "BeforeItemUse_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Excellent work so far, Keith."
+    },
+    "BeforeLastSwitchIn_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "Are you going to give up after coming so far?"
+    },
+    "BeforeLastSwitchIn_foe" => {
+      "changeBGM" => "Khaotic Good",
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "The moment is near Keith, let's see if you can finish what you've started!"
+    },
+    "BattleEndLoss" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "And you got my hopes up too, oh well... Guess I'll go back to searching for bikini babes..."
+    }
+  }
+
+  GRANDMASTERV2 = {
+    "RoundStartCommand_1_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => ["Barry", "bw choice"],
+      "speech" => "Ho ho ho... such delightful creatures!"
+    },
+    "BattlerFainted_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => ["Barry", "bw choice"],
+      "speech"  => "So that's how it works..."
+    },
+    "BattlerFainted_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => ["Barry", "bw choice"],
+      "speech"  => "I could feel that from back here!"
+    },
+    "BeforeItemUse_player" => {
+      "setSpeaker_A" => :GRANDMASTER,
+      "editWindow_A" => ["Yuna", "bw choice"],
+      "speech_A"  => "Yuna: *SKREEONK!!*",
+      "setSpeaker_B" => :GRANDMASTER,
+      "editWindow_B" => ["Barry", "bw choice"],
+      "speech_A"  => "Barry: No, Yuna, that's completely legal."
+    },
+    "BeforeItemUse_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => ["Barry", "bw choice"],
+      "speech" => "Forgive me, my finger slipped!"
+    },
+    "BeforeLastSwitchIn_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => ["Barry", "bw choice"],
+      "speech" => "Barry: Are you okay, child? You seem tense!"
+    },
+    "BeforeLastSwitchIn_foe" => {
+      "changeBGM" => "Khaotic Good",
+      "setSpeaker_A" => :GRANDMASTER,
+      "editWindow_A" => ["Barry", "bw choice"],
+      "speech_A" => "Barry: Quite the force of sentinels you have there! You don't mind if Yuna gets to play with her critter for a bit, hm? Go ahead, Yuna.",
+      "setSpeaker_B" => :GRANDMASTER,
+      "editWindow_B" => ["Yuna", "bw choice"],
+      "speech_B" => "Yuna: *BIDIBIDIBIDI!!!*"
+    },
+    "BattleEndLoss" => {
+      "setSpeaker" => nil,
+      "editWindow" => ["Barry", "bw choice"],
+      "speech" => "Come back next time, I'm sure you'll win."
+    }
+  }
+
+  SILKYSAINTV2 = {
+    "RoundStartCommand_1_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "*Tightens Durag* Durag, give me hope!"
+    },
+    "BattlerFainted_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "BOOM! How does my cooking taste!?"
+    },
+    "BattlerFainted_foe" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech"  => "IT DOESN'T MATTER HOW MANY TIMES I GET HIT! I'LL KEEP GETTING UP AGAIN AND AGAIN!!"
+    },
+    "BeforeItemUse_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "!\n!?\nAre you serious right now Keith?\nAre you actually for real?\nDid I just see-\nDid you just use an item!?\nAN ITEM!?!?!"
+    },
+    "BeforeLastSwitchIn_player" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "THIS IS WHAT TESTS YOUR TRUE POWER, KEITH!\nARE YOUR EMBERS FADING?\nOR DO YOU STILL HAVE AN INFERNO INSIDE YOU?!"
+    },
+    "BeforeLastSwitchIn_foe" => {
+      "changeBGM" => "Khaotic Good",
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "THE BATTLE HAS ONLY JUST BEGUN KEITH!\nMY FLAME IS ROARING!!\nME AND LUDICOLO ARE FILLED WITH NOTHING BUT DETERMINATION!!!!!!",
+      "changeWeather_8" => :Rain
+    },
+    "BattleEndLoss" => {
+      "setSpeaker" => nil,
+      "editWindow" => [nil, "bw choice"],
+      "speech" => "BOOM! Told ya you can't hang with me!"
     }
   }
 

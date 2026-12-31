@@ -591,11 +591,17 @@ Gender = Male
 BaseMoney = 100
 BattleBGM = Battle of the Deities
 #-------------------------------
+[ULTIMATELIFEFORM]
+Name = Fledgling Trainer
+Gender = Female
+BaseMoney = 100
+BattleBGM = Fatherly Fued
+#-------------------------------
 [DOJOMASTER]
 Name = Dojo Master
 Gender = Male
 BaseMoney = 100
-BattleBGM = Fatherly Fued
+BattleBGM = 
 #-------------------------------
 [SINNOHCHAMPION]
 Name = Champion
